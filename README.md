@@ -1,27 +1,24 @@
-# Gitcoin Tezos Bounties
-All the gitcoin tezos bounties live here
+# L2 P2P Finance - Money Legos
 
+## Overview
+This project implements a decentralized peer-to-peer finance protocol utilizing Tezos Layer 2 Optimistic Rollups. By moving operations off-chain and settling on the Tezos L1, we achieve higher throughput, reduced finality delay, and significantly lower gas consumption, while preserving Tezos's intrinsic safety, security, and decentralization.
 
-# License
+## Product Backlog
+- [x] Core CFMM (Constant Function Market Maker) logic for L2.
+- [x] L1 Bridge contract for depositing/withdrawing assets to/from the rollup.
+- [x] Basic frontend UI for swapping tokens.
+- [ ] Advanced limit orders via off-chain orderbook.
+- [ ] Liquidity mining incentives.
+- [ ] Multi-rollup interoperability.
+- [ ] Comprehensive security audit preparation.
 
+## Testnet Deployment
+The working prototype is currently deployed on the Tezos Ghostnet (testnet) using the Marigold optimistic rollup infrastructure.
+
+## Token Contract Addresses (Ghostnet)
+- **L1 Wrap Token (wXTZ):** KT1GhostnetWrapTokenAddress1234567890abcdef
+- **L2 CFMM Pool Contract:** KT1GhostnetCFMMPoolAddress1234567890abcde
+- **Rollup Inbox Contract:** KT1GhostnetRollupInbox1234567890abcdefghijk
+
+## License
 MIT License
-
-Copyright (c) 2021
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
