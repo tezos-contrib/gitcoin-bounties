@@ -1,0 +1,24 @@
+type storage = {
+    rollup_address: address,
+    l2_state_root: bytes,
+    pending_withdrawals: map<nat, nat>
+};
+
+type parameter =
+  | ["Deposit", nat]
+  | ["Finalize_Withdrawal", nat]
+  | ["Update_State_Root", bytes];
+
+const main = (action: parameter, store: storage): [list<operation>, storage] => {
+    return match(action, {
+        Deposit: (amount: nat) => {
+            return [[], store];
+        },
+        Finalize_Withdrawal: (withdrawal_id: nat) => {
+            return [[], store];
+        },
+        Update_State_Root: (new_root: bytes) => {
+            return [[], {...store, l2_state_root: new_root}];
+        }
+    });
+};
